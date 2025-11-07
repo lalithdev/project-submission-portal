@@ -1,0 +1,78 @@
+.button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0.75rem 1.5rem;
+  font-size: var(--font-size);
+  font-weight: var(--font-weight-medium);
+  border-radius: var(--radius-md);
+  transition: all 0.2s ease;
+  cursor: pointer;
+  border: none;
+}
+
+/* Primary variant */
+.button-primary {
+  background: var(--primary);
+  color: var(--primary-foreground);
+}
+
+.button-primary:hover {
+  background: var(--primary-dark);
+  transform: translateY(-1px);
+}
+
+/* Secondary variant */
+.button-secondary {
+  background: var(--secondary);
+  color: var(--secondary-foreground);
+}
+
+.button-secondary:hover {
+  background: var(--muted);
+  transform: translateY(-1px);
+}
+
+/* Destructive variant */
+.button-destructive {
+  background: var(--destructive);
+  color: var(--destructive-foreground);
+}
+
+.button-destructive:hover {
+  opacity: 0.9;
+  transform: translateY(-1px);
+}
+
+/* Size variants */
+.button-sm {
+  padding: 0.5rem 1rem;
+  font-size: 0.875rem;
+}
+
+.button-lg {
+  padding: 1rem 2rem;
+  font-size: 1.125rem;
+}
+
+/* Full width variant */
+.button-full {
+  width: 100%;
+}
+
+/* Disabled state */
+.button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+  transform: none;
+}
+
+/* Icon support */
+.button-icon {
+  gap: 0.5rem;
+}
+
+/* Suggested code change */
+.button-primary.button-lg.button-full {
+  /* Add any additional styles for the suggested button here */
+}
